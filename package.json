@@ -8,17 +8,17 @@
 	},
 	"description": "Reusable business components to enrich domain entities with common attributes like active, name, and more",
 	"devDependencies": {
-		"typescript": "~5.8"
+		"typescript": "^7.0"
 	},
 	"engines": {
-		"node": ">=18"
+		"node": ">=24"
 	},
 	"exports": "./cjs/domain-components.js",
 	"homepage": "https://it.rocks",
 	"files": [
 		"LICENSE",
 		"README.md",
-		"cjs/*",
+		"cjs",
 		"!*.map"
 	],
 	"keywords": [
@@ -53,5 +53,5 @@
 		"build": "tsc"
 	},
 	"types": "./cjs/domain-components.d.ts",
-	"version": "0.1.0"
+	"version": "0.1.1"
 }
