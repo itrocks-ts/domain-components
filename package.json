@@ -6,7 +6,7 @@
 	"dependencies": {
 		"@itrocks/required": "latest"
 	},
-	"description": "Reusable business components to enrich domain entities with common attributes like active, name, and more",
+	"description": "Reusable domain mixins to enrich entities with common attributes; currently: active, name",
 	"devDependencies": {
 		"typescript": "^7.0"
 	},
@@ -53,5 +53,5 @@
 		"build": "tsc"
 	},
 	"types": "./cjs/domain-components.d.ts",
-	"version": "0.1.2"
+	"version": "0.1.3"
 }
